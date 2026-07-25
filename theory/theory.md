@@ -72,7 +72,7 @@ A Half Adder adds two single-bit binary numbers and produces a **Sum** and a **C
 
 ### 3. Full Adder
 
-A Full Adder adds three single-bit inputs — two operand bits (A, B) and a carry-in (Cin) — producing a **Sum** and a **Carry-out (Cout)**. It is typically built using two Half Adders and an OR gate.
+A Full Adder adds three single-bit inputs which are two operand bits (A, B) and a carry-in (Cin) producing a **Sum** and a **Carry-out (Cout)**. It is typically built using two Half Adders and an OR gate.
 
 **Equations:**
 - Sum = A ⊕ B ⊕ Cin
