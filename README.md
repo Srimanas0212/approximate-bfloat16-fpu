@@ -1,10 +1,10 @@
 ## Project Description
 
-**Approximate BFloat16 Floating-Point Unit (FPU)** — designed and implemented at the transistor level using Cadence Virtuoso.
+**Approximate BFloat16 Floating-Point Unit (FPU)** designed and implemented at the transistor level using Cadence Virtuoso.
 
-This project implements a hardware **Floating-Point Multiplier/Adder Unit** for the **bfloat16 (Brain Floating Point)** format — a 16-bit floating-point representation widely adopted in AI/ML accelerators for its balance between dynamic range and hardware efficiency. Unlike IEEE 754 half-precision (FP16), bfloat16 retains the full 8-bit exponent of FP32 while truncating the mantissa to 7 bits, making it well-suited for deep learning workloads where range matters more than precision.
+This project implements a hardware **Floating-Point Multiplier/Adder Unit** for the **bfloat16 (Brain Floating Point)** format which is a 16-bit floating-point representation widely adopted in AI/ML accelerators for its balance between dynamic range and hardware efficiency. Unlike IEEE 754 half-precision (FP16), bfloat16 retains the full 8-bit exponent of FP32 while truncating the mantissa to 7 bits, making it well-suited for deep learning workloads where range matters more than precision.
 
-The design follows **approximate computing principles**, trading a controlled degree of numerical precision for reduced circuit complexity, lower power consumption, and improved speed — an increasingly relevant approach for energy-constrained AI hardware.
+The design follows **approximate computing principles**, trading a controlled degree of numerical precision for reduced circuit complexity, lower power consumption, and improved speed. It is an increasingly relevant approach for energy-constrained AI hardware.
 
 ### Format Overview
 
@@ -21,7 +21,7 @@ The standard bfloat16 format consists of:
 | **Exponent** | Adds the two exponents | 8-bit Ripple Carry Adder (1 Half Adder + 7 Full Adders) built from CMOS XOR, AND, OR gates |
 | **Mantissa** | Multiplies the two mantissas | 7×7 Array Multiplier, reusing the same custom half adder/full adder cells |
 
-All logic gates (XOR, AND, OR, half adders, full adders) were designed from scratch at the **CMOS transistor level** in Cadence Virtuoso, rather than using standard cell libraries — giving full control over the transistor sizing and approximate design trade-offs.
+All logic gates (XOR, AND, OR, half adders, full adders) were designed from scratch at the **CMOS transistor level** in Cadence Virtuoso, rather than using standard cell libraries as it gives full control over the transistor sizing and approximate design trade-offs.
 
 ### Output Format
 
